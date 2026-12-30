@@ -1,0 +1,1 @@
+{"id":"dice","name":"Кубик","color":"#7b2fc0","about":"Бросает кубик по нажатию A","html":"<style>body{margin:0;height:100vh;display:flex;align-items:center;justify-content:center;color:#fff;font:160px sans-serif}</style><b id=d>🎲</b><script>const roll=()=>d.textContent=1+Math.floor(Math.random()*6);onmessage=e=>{if(e.data.button===\"ok\")roll()};onclick=roll</script>"}
